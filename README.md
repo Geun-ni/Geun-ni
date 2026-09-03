@@ -15,10 +15,11 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=Geun-ni&utm_content=farm">
-<img
-  src="https://render.gitanimals.org/farms/Geun-ni"
-  width="600"
-  height="300"
-/>
+<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=Geun-ni&utm_content=line">
+  <img
+    src="https://render.gitanimals.org/lines/Geun-ni?pet-id=883141319541320563"
+    width="600"
+    height="120"
+  />
 </a>
+  
