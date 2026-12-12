@@ -1,4 +1,4 @@
-## WELCOME TO GEUNINIWORLD 👋
+## WELCOME TO GEUN-NI WORLD 👋
 
 <!--
 **Geun-ni/Geun-ni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
